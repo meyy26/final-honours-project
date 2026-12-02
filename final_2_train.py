@@ -14,7 +14,7 @@ ap.add_argument("--name", default=None, help="label used in the output filename"
 ap.add_argument("--include-locked", action="store_true")
 ap.add_argument("--hidden", type=int, default=16)
 ap.add_argument("--filters", type=int, default=8)
-ap.add_argument("--dropout", type=float, default=0.5)
+ap.add_argument("--dropout", type=float, default=0.3)
 ap.add_argument("--wd", type=float, default=0.01)
 ap.add_argument("--epochs", type=int, default=40)
 a = ap.parse_args()
